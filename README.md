@@ -69,17 +69,18 @@ Customer-Churn-Intelligence-Dashboard/
 │   └── customer_churn.ipynb
 │
 ├── screenshots/
-│   ├── executive_overview.png
-│   ├── customer_analytics.png
-│   ├── churn_prediction.png
-│   ├── customer_segmentation.png
-│   └── reports_downloads.png
+│   ├── 01_executive_overview.png
+│   ├── 02_customer_analytics.png
+│   ├── 03_churn_prediction.png
+│   ├── 04_customer_segmentation.png
+│   ├── 05_reports_downloads.png
+│   └── desktop.ini
 │
 ├── .gitignore
 └── README.md
 ```
 
-**Note:** The dataset and virtual environment are excluded from GitHub. The dataset folder is where you should place the downloaded CSV file locally.
+**Note:** The dataset and virtual environment are excluded from GitHub. Download the dataset separately and place it in `app/data/` before running the application.
 
 ## 📊 Dataset
 
@@ -87,7 +88,7 @@ This project uses the **Telco Customer Churn Dataset**, which contains customer 
 
 **Dataset filename:** `WA_Fn-UseC_-Telco-Customer-Churn.csv`
 
-The dataset is not included in this repository. Download the dataset separately and place it inside:
+The dataset is not included in this repository. Download the CSV file separately and place it inside:
 
 `app/data/`
 
@@ -151,31 +152,31 @@ Open the local URL displayed in your terminal, usually:
 
 Displays key business metrics, customer statistics, churn rate, and overall insights.
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/01_executive_overview.png)
 
 ### 2. Customer Analytics
 
 Displays customer demographics, service information, contract distribution, and churn analysis.
 
-![Customer Analytics](screenshots/customer_analytics.png)
+![Customer Analytics](screenshots/02_customer_analytics.png)
 
 ### 3. Churn Prediction
 
 Allows users to enter customer details and view predicted churn probability and risk classification.
 
-![Churn Prediction](screenshots/churn_prediction.png)
+![Churn Prediction](screenshots/03_churn_prediction.png)
 
 ### 4. Customer Segmentation
 
 Provides insights into different customer groups and their behavior.
 
-![Customer Segmentation](screenshots/customer_segmentation.png)
+![Customer Segmentation](screenshots/04_customer_segmentation.png)
 
 ### 5. Reports & Downloads
 
 Provides report generation and downloadable analytical outputs.
 
-![Reports and Downloads](screenshots/reports_downloads.png)
+![Reports and Downloads](screenshots/05_reports_downloads.png)
 
 ## 🎯 Project Objectives
 
