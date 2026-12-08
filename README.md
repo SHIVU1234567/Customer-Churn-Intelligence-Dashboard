@@ -1,6 +1,6 @@
 ﻿# 📊 Customer Churn Intelligence Dashboard
 
-An interactive Machine Learning application built with **Python, Scikit-learn and Streamlit** to analyze telecom customer behavior, predict customer churn probability and support data-driven retention decisions.
+An interactive Machine Learning application built with **Python, Scikit-learn, and Streamlit** to analyze telecom customer behavior, predict customer churn probability, and support data-driven retention decisions.
 
 ## 🚀 Project Overview
 
@@ -8,7 +8,7 @@ Customer churn occurs when customers discontinue a company's products or service
 
 The **Customer Churn Intelligence Dashboard** is an interactive Data Science project that uses Machine Learning to estimate the probability of telecom customers leaving a service provider.
 
-The application combines customer analytics, interactive visualizations, predictive modeling and customer segmentation in one dashboard.
+The application combines customer analytics, interactive visualizations, predictive modeling, and customer segmentation in one dashboard.
 
 ## ✨ Key Features
 
@@ -37,8 +37,7 @@ The application combines customer analytics, interactive visualizations, predict
 
 The application uses a trained Scikit-learn Machine Learning pipeline saved using Joblib.
 
-**Model file:**
-`app/models/churn_pipeline.pkl`
+**Model file:** `app/models/churn_pipeline.pkl`
 
 The model uses customer information such as:
 
@@ -50,7 +49,7 @@ The model uses customer information such as:
 - Monthly charges
 - Total charges
 
-The model generates churn probabilities that help identify customers who may be at risk of leaving.
+The model generates churn probabilities to help identify customers who may be at risk of leaving.
 
 ## 📂 Project Structure
 
@@ -69,19 +68,24 @@ Customer-Churn-Intelligence-Dashboard/
 ├── notebooks/
 │   └── customer_churn.ipynb
 │
+├── screenshots/
+│   ├── executive_overview.png
+│   ├── customer_analytics.png
+│   ├── churn_prediction.png
+│   ├── customer_segmentation.png
+│   └── reports_downloads.png
+│
 ├── .gitignore
 └── README.md
 ```
 
-**Note:** The dataset and virtual environment are excluded from GitHub. The data folder shown above is where you should place the downloaded dataset locally.
+**Note:** The dataset and virtual environment are excluded from GitHub. The dataset folder is where you should place the downloaded CSV file locally.
 
 ## 📊 Dataset
 
-This project uses the **Telco Customer Churn Dataset**, containing customer demographics, subscribed services, billing information and churn status.
+This project uses the **Telco Customer Churn Dataset**, which contains customer demographics, subscribed services, billing information, and churn status.
 
-Dataset file:
-
-`WA_Fn-UseC_-Telco-Customer-Churn.csv`
+**Dataset filename:** `WA_Fn-UseC_-Telco-Customer-Churn.csv`
 
 The dataset is not included in this repository. Download the dataset separately and place it inside:
 
@@ -101,7 +105,7 @@ git clone https://github.com/SHIVU1234567/Customer-Churn-Intelligence-Dashboard.
 cd Customer-Churn-Intelligence-Dashboard
 ```
 
-### 3. Create a virtual environment (recommended)
+### 3. Create a virtual environment
 
 ```bash
 python -m venv .venv
@@ -143,19 +147,39 @@ Open the local URL displayed in your terminal, usually:
 
 ## 📸 Dashboard Screenshots
 
-Screenshots of the application will be added here.
+### 1. Executive Overview
 
-Suggested screenshots:
+Displays key business metrics, customer statistics, churn rate, and overall insights.
 
-- Executive Overview
-- Customer Analytics
-- Churn Prediction
-- Customer Segmentation
-- Reports & Downloads
+![Executive Overview](screenshots/executive_overview.png)
+
+### 2. Customer Analytics
+
+Displays customer demographics, service information, contract distribution, and churn analysis.
+
+![Customer Analytics](screenshots/customer_analytics.png)
+
+### 3. Churn Prediction
+
+Allows users to enter customer details and view predicted churn probability and risk classification.
+
+![Churn Prediction](screenshots/churn_prediction.png)
+
+### 4. Customer Segmentation
+
+Provides insights into different customer groups and their behavior.
+
+![Customer Segmentation](screenshots/customer_segmentation.png)
+
+### 5. Reports & Downloads
+
+Provides report generation and downloadable analytical outputs.
+
+![Reports and Downloads](screenshots/reports_downloads.png)
 
 ## 🎯 Project Objectives
 
-- Understand customer churn patterns using exploratory data analysis.
+- Understand customer churn patterns using Exploratory Data Analysis (EDA).
 - Apply Machine Learning to predict customer churn.
 - Build an interactive dashboard for customer analytics.
 - Visualize customer behavior and business insights.
@@ -175,7 +199,9 @@ Suggested screenshots:
 
 B.Tech – Artificial Intelligence and Data Science
 
-GitHub: [SHIVU1234567](https://github.com/SHIVU1234567)
+📧 **Email:** shivalidhumal@gmail.com
+
+🐙 **GitHub:** [SHIVU1234567](https://github.com/SHIVU1234567)
 
 ## 🏷️ Project Information
 
