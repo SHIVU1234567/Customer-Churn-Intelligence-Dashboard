@@ -1,35 +1,62 @@
-﻿# Customer Churn Intelligence Dashboard
+﻿# 📊 Customer Churn Intelligence Dashboard
 
-An interactive Machine Learning web application that predicts telecom customer churn using Python, Scikit-learn and Streamlit.
+An interactive Machine Learning application built with **Python, Scikit-learn and Streamlit** to analyze telecom customer behavior, predict customer churn probability and support data-driven retention decisions.
 
-## Project Overview
+## 🚀 Project Overview
 
-Customer churn occurs when customers stop using a company's services. This project uses Machine Learning to estimate the probability that a telecom customer will leave a service provider.
+Customer churn occurs when customers discontinue a company's products or services. Predicting customer churn helps businesses identify customers who may leave and take proactive steps to improve customer retention.
 
-The application provides an interactive dashboard for customer analytics, churn prediction, segmentation and reports.
+The **Customer Churn Intelligence Dashboard** is an interactive Data Science project that uses Machine Learning to estimate the probability of telecom customers leaving a service provider.
 
-## Features
+The application combines customer analytics, interactive visualizations, predictive modeling and customer segmentation in one dashboard.
 
-- Interactive executive dashboard
-- Customer churn analytics and visualizations
-- Machine Learning-based churn prediction
-- Churn probability and risk classification
-- Customer segmentation
-- Reports and data downloads
+## ✨ Key Features
 
-## Technologies Used
+- **Executive Overview:** View important customer and business insights.
+- **Customer Analytics:** Explore customer behavior and churn patterns.
+- **Churn Prediction:** Predict whether a customer is likely to leave.
+- **Risk Classification:** Categorize customers based on predicted churn probability.
+- **Customer Segmentation:** Analyze different customer groups.
+- **Reports & Downloads:** Generate and download analytical reports.
+- **Interactive Visualizations:** Explore data through interactive charts.
 
-- Python
-- Streamlit
-- Pandas and NumPy
-- Plotly and Matplotlib
-- Scikit-learn
-- Joblib
+## 🛠️ Technologies Used
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Streamlit | Interactive web application |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine Learning |
+| Plotly | Interactive visualizations |
+| Matplotlib | Data visualization |
+| Joblib | Model serialization |
+
+## 🧠 Machine Learning
+
+The application uses a trained Scikit-learn Machine Learning pipeline saved using Joblib.
+
+**Model file:**
+`app/models/churn_pipeline.pkl`
+
+The model uses customer information such as:
+
+- Gender and senior citizen status
+- Customer tenure
+- Contract type
+- Internet and phone services
+- Payment method
+- Monthly charges
+- Total charges
+
+The model generates churn probabilities that help identify customers who may be at risk of leaving.
+
+## 📂 Project Structure
 
 ```text
-customer_churn_dashboard_upgrade/
+Customer-Churn-Intelligence-Dashboard/
+│
 ├── app/
 │   ├── app.py
 │   ├── README.md
@@ -38,72 +65,126 @@ customer_churn_dashboard_upgrade/
 │   │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 │   └── models/
 │       └── churn_pipeline.pkl
+│
 ├── notebooks/
+│   └── customer_churn.ipynb
+│
 ├── .gitignore
 └── README.md
 ```
 
-## Dataset
+**Note:** The dataset and virtual environment are excluded from GitHub. The data folder shown above is where you should place the downloaded dataset locally.
 
-This project uses the Telco Customer Churn dataset.
+## 📊 Dataset
 
-The CSV dataset is not included in this repository. Download the dataset and place it here:
+This project uses the **Telco Customer Churn Dataset**, containing customer demographics, subscribed services, billing information and churn status.
 
-```text
-app/data/WA_Fn-UseC_-Telco-Customer-Churn.csv
-```
+Dataset file:
 
-## Installation and Setup
+`WA_Fn-UseC_-Telco-Customer-Churn.csv`
 
-1. Clone the repository:
+The dataset is not included in this repository. Download the dataset separately and place it inside:
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+`app/data/`
 
-2. Navigate to the project folder:
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
 
 ```bash
-cd customer_churn_dashboard_upgrade
+git clone https://github.com/SHIVU1234567/Customer-Churn-Intelligence-Dashboard.git
 ```
 
-3. Install the required packages:
+### 2. Navigate to the project directory
+
+```bash
+cd Customer-Churn-Intelligence-Dashboard
+```
+
+### 3. Create a virtual environment (recommended)
+
+```bash
+python -m venv .venv
+```
+
+### 4. Activate the virtual environment
+
+**Windows PowerShell:**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 5. Install dependencies
 
 ```bash
 python -m pip install -r app/requirements.txt
 ```
 
-4. Run the Streamlit application:
+### 6. Add the dataset
+
+Download the Telco Customer Churn CSV file and place it inside:
+
+```text
+app/data/WA_Fn-UseC_-Telco-Customer-Churn.csv
+```
+
+### 7. Run the application
 
 ```bash
 python -m streamlit run app/app.py
 ```
 
-5. Open the local URL displayed in your terminal.
+### 8. Open the dashboard
 
-## Machine Learning
+Open the local URL displayed in your terminal, usually:
 
-The application uses a trained Scikit-learn pipeline saved as a Pickle file.
+`http://localhost:8501`
 
-Model location:
+## 📸 Dashboard Screenshots
 
-```text
-app/models/churn_pipeline.pkl
-```
+Screenshots of the application will be added here.
 
-The model analyzes customer details such as tenure, contract type, internet service and billing information to estimate churn probability.
+Suggested screenshots:
 
-## Future Improvements
+- Executive Overview
+- Customer Analytics
+- Churn Prediction
+- Customer Segmentation
+- Reports & Downloads
 
-- Deploy the dashboard online
-- Improve model performance
-- Add more machine learning algorithms
-- Enhance customer retention recommendations
+## 🎯 Project Objectives
 
-## Author
+- Understand customer churn patterns using exploratory data analysis.
+- Apply Machine Learning to predict customer churn.
+- Build an interactive dashboard for customer analytics.
+- Visualize customer behavior and business insights.
+- Demonstrate an end-to-end Data Science workflow.
 
-AI & Data Science Graduate
+## 🔮 Future Enhancements
 
-## Project Category
+- Deploy the dashboard using Streamlit Community Cloud.
+- Experiment with advanced Machine Learning algorithms.
+- Improve prediction performance through hyperparameter tuning.
+- Add customer retention recommendations.
+- Integrate real-time customer data.
 
-Machine Learning | Data Science | Streamlit Web Application
+## 👩‍💻 Author
+
+**Shivali Dhumal**
+
+B.Tech – Artificial Intelligence and Data Science
+
+GitHub: [SHIVU1234567](https://github.com/SHIVU1234567)
+
+## 🏷️ Project Information
+
+**Category:** Data Science | Machine Learning | Predictive Analytics
+
+**Application:** Interactive Web Dashboard
+
+**Status:** Developed
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
