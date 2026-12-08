@@ -1,50 +1,56 @@
+﻿# Customer Churn Intelligence Dashboard
 
-# Customer Churn Prediction System
-
-A Machine Learning-based web application that predicts whether a telecom customer is likely to leave a service provider.
+An interactive Machine Learning web application that predicts telecom customer churn using Python, Scikit-learn and Streamlit.
 
 ## Project Overview
 
-The Customer Churn Prediction System uses a trained Machine Learning pipeline to analyze customer information and predict churn probability.
+Customer churn occurs when customers stop using a company's services. This project uses Machine Learning to estimate the probability that a telecom customer will leave a service provider.
 
-The application is developed using Python and Streamlit, providing an interactive interface for entering customer details and viewing prediction results.
+The application provides an interactive dashboard for customer analytics, churn prediction, segmentation and reports.
 
 ## Features
 
-- Customer information input form
+- Interactive executive dashboard
+- Customer churn analytics and visualizations
 - Machine Learning-based churn prediction
-- Churn probability visualization
-- Customer risk classification
-- Monthly and total charges analysis
-- Interactive dashboard
+- Churn probability and risk classification
+- Customer segmentation
+- Reports and data downloads
 
 ## Technologies Used
 
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
 - Streamlit
+- Pandas and NumPy
+- Plotly and Matplotlib
+- Scikit-learn
 - Joblib
 
 ## Project Structure
 
 ```text
-Customer-Churn-Prediction/
-│
+customer_churn_dashboard_upgrade/
 ├── app/
-│   └── app.py
-│
-├── models/
-│   └── churn_pipeline.pkl
-│
+│   ├── app.py
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── data/
+│   │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│   └── models/
+│       └── churn_pipeline.pkl
 ├── notebooks/
-│   └── churn_analysis.ipynb
-│
-├── requirements.txt
 ├── .gitignore
 └── README.md
+```
+
+## Dataset
+
+This project uses the Telco Customer Churn dataset.
+
+The CSV dataset is not included in this repository. Download the dataset and place it here:
+
+```text
+app/data/WA_Fn-UseC_-Telco-Customer-Churn.csv
 ```
 
 ## Installation and Setup
@@ -55,16 +61,16 @@ Customer-Churn-Prediction/
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-2. Open the project folder:
+2. Navigate to the project folder:
 
 ```bash
-cd Customer-Churn-Prediction
+cd customer_churn_dashboard_upgrade
 ```
 
-3. Install dependencies:
+3. Install the required packages:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install -r app/requirements.txt
 ```
 
 4. Run the Streamlit application:
@@ -73,21 +79,31 @@ python -m pip install -r requirements.txt
 python -m streamlit run app/app.py
 ```
 
+5. Open the local URL displayed in your terminal.
+
 ## Machine Learning
 
-The project uses a trained Scikit-learn pipeline to predict customer churn based on customer account details, service subscriptions, tenure, and billing information.
+The application uses a trained Scikit-learn pipeline saved as a Pickle file.
+
+Model location:
+
+```text
+app/models/churn_pipeline.pkl
+```
+
+The model analyzes customer details such as tenure, contract type, internet service and billing information to estimate churn probability.
 
 ## Future Improvements
 
-- Deploy the application online
-- Add more Machine Learning models
-- Improve prediction performance
-- Add customer churn analysis reports
+- Deploy the dashboard online
+- Improve model performance
+- Add more machine learning algorithms
+- Enhance customer retention recommendations
 
 ## Author
 
-AI & Data Science Student
+AI & Data Science Graduate
 
-## Project Type
+## Project Category
 
 Machine Learning | Data Science | Streamlit Web Application

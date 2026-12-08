@@ -32,7 +32,7 @@ FEATURES = [
 ]
 
 # ============================================================
-# 2. PROFESSIONAL THEME
+# 2. PROFESSIONAL THEME - LARGER TEXT AND BUTTONS
 # ============================================================
 
 st.markdown("""
@@ -41,6 +41,7 @@ st.markdown("""
 
 html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
+    font-size: 17px !important;
 }
 
 .stApp {
@@ -53,13 +54,33 @@ html, body, [class*="css"] {
     padding: 1.6rem 2.2rem 3rem;
 }
 
+/* SIDEBAR */
+
 [data-testid="stSidebar"] {
     background: linear-gradient(180deg, #101d35 0%, #1b3558 100%);
 }
 
 [data-testid="stSidebar"] * {
     color: #edf4ff;
+    font-size: 16px;
 }
+
+/* SUCCESS MESSAGE FIX */
+
+[data-testid="stSidebar"] [data-testid="stAlert"] {
+    background-color: #e8f5e9 !important;
+    border: 1px solid #b7dfc0 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stAlert"] *,
+[data-testid="stSidebar"] [data-testid="stAlert"] p,
+[data-testid="stSidebar"] [data-testid="stAlert"] div,
+[data-testid="stSidebar"] [data-testid="stAlert"] span {
+    color: #14532d !important;
+    opacity: 1 !important;
+}
+
+/* SIDEBAR INPUTS */
 
 [data-testid="stSidebar"] [data-baseweb="select"] > div,
 [data-testid="stSidebar"] input {
@@ -67,33 +88,63 @@ html, body, [class*="css"] {
     color: #14233c !important;
 }
 
+/* HEADINGS */
+
 h1 {
     color: #142b4a;
     font-weight: 800;
+    font-size: 36px !important;
 }
 
-h2, h3 {
+h2 {
     color: #193b61;
     font-weight: 700;
+    font-size: 29px !important;
 }
+
+h3 {
+    color: #193b61;
+    font-weight: 700;
+    font-size: 24px !important;
+}
+
+h4 {
+    font-size: 21px !important;
+}
+
+/* NORMAL TEXT */
+
+p, label, li, .stMarkdown, .stCaption {
+    font-size: 17px !important;
+}
+
+/* METRIC CARDS */
 
 div[data-testid="stMetric"] {
     background: white;
     border: 1px solid #e4eaf2;
     border-radius: 15px;
-    padding: 17px 19px;
+    padding: 20px 21px;
     box-shadow: 0 5px 18px rgba(20,43,74,.055);
 }
 
 [data-testid="stMetricLabel"] {
     color: #64748b !important;
     font-weight: 600;
+    font-size: 16px !important;
 }
 
 [data-testid="stMetricValue"] {
     color: #173b63 !important;
     font-weight: 800;
+    font-size: 29px !important;
 }
+
+[data-testid="stMetricDelta"] {
+    font-size: 15px !important;
+}
+
+/* CHARTS */
 
 div[data-testid="stPlotlyChart"] {
     background: white;
@@ -102,15 +153,59 @@ div[data-testid="stPlotlyChart"] {
     padding: 8px;
 }
 
+/* BUTTONS */
+
 .stButton > button,
-.stDownloadButton > button {
-    border-radius: 9px;
-    font-weight: 600;
-    min-height: 42px;
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 17px !important;
+    min-height: 50px !important;
+    padding: 12px 24px !important;
+    transition: all 0.2s ease;
 }
 
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    transform: translateY(-1px);
+}
+
+/* INPUT FIELDS */
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea {
+    font-size: 17px !important;
+    min-height: 45px !important;
+}
+
+/* DROPDOWN AND SELECTBOX */
+
+.stSelectbox div[data-baseweb="select"],
+.stMultiSelect div[data-baseweb="select"] {
+    font-size: 17px !important;
+}
+
+/* RADIO BUTTONS AND CHECKBOXES */
+
+.stRadio label,
+.stCheckbox label {
+    font-size: 16px !important;
+}
+
+/* DATA TABLES */
+
+[data-testid="stDataFrame"] {
+    font-size: 16px !important;
+}
+
+/* HERO BANNER */
+
 .hero {
-    padding: 22px 25px;
+    padding: 25px 28px;
     border-radius: 17px;
     color: white;
     background: linear-gradient(110deg, #142b4a, #24558a);
@@ -120,11 +215,39 @@ div[data-testid="stPlotlyChart"] {
 .hero h1 {
     color: white !important;
     margin: 0;
+    font-size: 36px !important;
 }
 
 .hero p {
     color: #dbeafe !important;
-    margin-top: 7px;
+    margin-top: 9px;
+    font-size: 17px !important;
+}
+
+/* INFO MESSAGES */
+
+[data-testid="stAlert"] {
+    font-size: 16px !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding: 1rem;
+    }
+
+    h1, .hero h1 {
+        font-size: 28px !important;
+    }
+
+    h2 {
+        font-size: 24px !important;
+    }
+
+    .hero {
+        padding: 18px;
+    }
 }
 </style>
 """, unsafe_allow_html=True)
@@ -251,9 +374,7 @@ else:
 
 
 def get_churn_index():
-    """
-    Identify the positive churn class from model.classes_.
-    """
+    """Identify the positive churn class from model.classes_."""
 
     if not hasattr(model, "classes_"):
         raise ValueError(
@@ -291,7 +412,6 @@ def predict_probabilities(input_data):
         )
 
     probabilities = model.predict_proba(input_data[FEATURES])
-
     churn_index = get_churn_index()
 
     return probabilities[:, churn_index]
@@ -322,7 +442,7 @@ def style_chart(fig, height=350):
         font=dict(
             family="Inter, sans-serif",
             color="#334155",
-            size=12
+            size=14
         ),
         margin=dict(l=25, r=25, t=55, b=25),
         legend_title_text=""
@@ -343,13 +463,8 @@ def style_chart(fig, height=350):
 
 
 def metric_row(data):
-
     total = len(data)
-
-    churned = int(
-        (data["Churn"] == "Yes").sum()
-    )
-
+    churned = int((data["Churn"] == "Yes").sum())
     retained = total - churned
 
     churn_rate = (
@@ -383,11 +498,11 @@ with st.sidebar:
 
     st.markdown("""
     <div style="padding:14px 8px 18px">
-        <div style="font-size:30px">📊</div>
-        <div style="font-size:20px;font-weight:800;color:white">
+        <div style="font-size:34px">📊</div>
+        <div style="font-size:23px;font-weight:800;color:white">
             Churn Intelligence
         </div>
-        <div style="font-size:12px;color:#b9cbe3;margin-top:5px">
+        <div style="font-size:14px;color:#b9cbe3;margin-top:5px">
             CUSTOMER ANALYTICS PLATFORM
         </div>
     </div>
@@ -788,7 +903,7 @@ elif page == "Customer Analytics":
         filtered[display_cols],
         use_container_width=True,
         hide_index=True,
-        height=350
+        height=400
     )
 
 
@@ -821,10 +936,7 @@ elif page == "Churn Prediction":
         p1, p2, p3, p4 = st.columns(4)
 
         with p1:
-            gender = st.selectbox(
-                "Gender",
-                ["Male", "Female"]
-            )
+            gender = st.selectbox("Gender", ["Male", "Female"])
 
         with p2:
             senior = st.selectbox(
@@ -834,16 +946,10 @@ elif page == "Churn Prediction":
             )
 
         with p3:
-            partner = st.selectbox(
-                "Partner",
-                ["Yes", "No"]
-            )
+            partner = st.selectbox("Partner", ["Yes", "No"])
 
         with p4:
-            dependents = st.selectbox(
-                "Dependents",
-                ["Yes", "No"]
-            )
+            dependents = st.selectbox("Dependents", ["Yes", "No"])
 
         st.markdown("#### Services")
 
@@ -851,10 +957,7 @@ elif page == "Churn Prediction":
 
         with s1:
 
-            phone = st.selectbox(
-                "Phone Service",
-                ["Yes", "No"]
-            )
+            phone = st.selectbox("Phone Service", ["Yes", "No"])
 
             multiple = st.selectbox(
                 "Multiple Lines",
@@ -1048,12 +1151,8 @@ elif page == "Churn Prediction":
                         "text": "Estimated churn probability"
                     },
                     gauge={
-                        "axis": {
-                            "range": [0, 100]
-                        },
-                        "bar": {
-                            "color": color
-                        },
+                        "axis": {"range": [0, 100]},
+                        "bar": {"color": color},
                         "steps": [
                             {
                                 "range": [0, 40],
@@ -1293,7 +1392,7 @@ elif page == "Customer Segmentation":
         display[cols],
         use_container_width=True,
         hide_index=True,
-        height=360
+        height=400
     )
 
     st.download_button(

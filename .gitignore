@@ -1,8 +1,8 @@
-# Python virtual environment
+# Python virtual environments
 .venv/
 venv/
 
-# Dataset
+# Dataset files
 data/
 *.csv
 
