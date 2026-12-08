@@ -1,5 +1,7 @@
 ﻿# 📊 Customer Churn Intelligence Dashboard
+🚀 **Live Demo:** [Open Customer Churn Intelligence Dashboard](https://customer-churn-intelligence-dashboard-8rjh7ks8jds7mzpqwxisyk.streamlit.app/)
 
+💻 **GitHub Repository:** [View Source Code](https://github.com/SHIVU1234567/Customer-Churn-Intelligence-Dashboard)
 An interactive Machine Learning application built with **Python, Scikit-learn, and Streamlit** to analyze telecom customer behavior, predict customer churn probability, and support data-driven retention decisions.
 
 ## 🚀 Project Overview
